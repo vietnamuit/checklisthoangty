@@ -1,0 +1,13 @@
+{
+  "name": "Checklist kiểm tra vệ sinh Hoàng Ty",
+  "short_name": "Checklist HT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1ea",
+  "theme_color": "#8b331c",
+  "lang": "vi",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
