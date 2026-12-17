@@ -1,5 +1,5 @@
 // Cho phép mở checklist khi mất mạng. Đổi VERSION mỗi lần sửa index.html để máy người dùng lấy bản mới.
-const VERSION = 'ht-checklist-v10-1';
+const VERSION = 'ht-checklist-v11-1';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', e => {
